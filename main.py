@@ -2,7 +2,8 @@
 import streamlit as st
  
 # give a title to our app
-st.title("Hanan's BMI Calculator")
+st.title("Hanan'Shawal BMI Calculator")
+st.subheader("The Power of Streamlit")
  
 # TAKE WEIGHT INPUT in kgs
 weight = st.number_input("Enter your weight (in kgs)")
